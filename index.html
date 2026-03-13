@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Advanced CSS Repetisjon</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <header>
+      <nav class="nav">
+        <h1 class="logo">BoringCorp</h1>
+
+        <ul class="nav-links">
+          <li><a href="#home">Home</a></li>
+          <li><a href="#about">About</a></li>
+          <li><a href="#services">Services</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+
+      <button
+        class="burger"
+        popovertarget="mobile-menu"
+        popovertargetaction="toggle"
+      >
+        ☰
+      </button>
+    </header>
+    <div id="mobile-menu" popover class="mobile-menu">
+      <ul>
+        <li><a href="#home">Home</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#services">Services</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </div>
+    <section class="hero">
+      <div class="hero-content">
+        <h2>Boring software done right</h2>
+        <p>
+          Boring software for boring companies that value reliability over hype!
+        </p>
+        <button class="hero-btn">Learn more</button>
+      </div>
+    </section>
+
+    <main class="main-grid">
+      <section class="card">
+        <h2>Fast delivery</h2>
+        <p>We deliver very boring products SUPER fast.</p>
+      </section>
+
+      <section class="card">
+        <h2>Reliable Services</h2>
+        <p>Our services are predictable, stable and EXTREMLY boring.</p>
+      </section>
+
+      <section class="card">
+        <h2>Corporate services</h2>
+        <p>We help companies embrace the beauty of boring software.</p>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <p>&copy; 2026 BoringCorp.</p>
+    </footer>
+  </body>
+</html>
